@@ -122,7 +122,7 @@ LINE 後台的選項位置常常改版，對不上時以畫面為準。
 
 | 現象 | 原因 |
 |---|---|
-| 回「這個帳號沒有使用權限。」 | 還沒做步驟 8，或 userId 填錯 |
+| 回「這個帳號沒有使用權限。」 | 還沒做步驟 8，或 userId 填錯。都沒錯的話，是當天重讀名單的次數用完了：不在名單上的人一天合計只會讓 bot 重讀 20 次。請一個已開通的人傳句話給 bot，或等到隔天 |
 | 完全沒回，Webhook 的 Verify 也失敗 | Webhook URL 填錯，或 Channel secret 填錯 |
 | Verify 成功但訊息沒回 | **Use webhook** 沒開，或 Channel access token 填錯 |
 | 群組裡沒回 | 沒有 @bot；電腦版 LINE 的 @ 選單不列官方帳號，電腦上請用私訊 |
@@ -251,7 +251,7 @@ If there is no reply, check in this order:
 
 | Symptom | Cause |
 |---|---|
-| It replies "這個帳號沒有使用權限。" | Step 8 hasn't been done, or the userId is wrong |
+| It replies "這個帳號沒有使用權限。" | Step 8 hasn't been done, or the userId is wrong. If both are right, the day's re-reads of the user list are used up: people who aren't on it can make the bot re-read it only 20 times a day in total. Have someone who is already enabled message the bot, or wait until the next day |
 | No reply at all, and the webhook's Verify also fails | The Webhook URL is wrong, or the Channel secret is wrong |
 | Verify succeeds but messages get no reply | **Use webhook** is off, or the Channel access token is wrong |
 | No reply in a group | The bot wasn't @mentioned; the desktop LINE @ menu doesn't list official accounts, so use a one-on-one chat on a computer |
