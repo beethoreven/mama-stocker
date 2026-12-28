@@ -11,6 +11,7 @@ mama-stocker 是一個 LINE bot：把股票名稱或代號傳給它，它回股�
 | 子系統 | Repo | 部署/產出 |
 |---|---|---|
 | `router-backend/` | [beethoreven/router-backend](https://github.com/beethoreven/router-backend) | 部署在 Render 的共用後端；mama-stocker 是其中的 `apps/mama_stocker/`，掛在 `/mama-stocker` |
+| `mama-stocker-playwright/` | [beethoreven/mama-stocker-playwright](https://github.com/beethoreven/mama-stocker-playwright) | 不部署；從 LINE 的角度測整條路的端對端測試，只在本機執行。規格在 [`spec/SPEC.md`](spec/SPEC.md) |
 
 ### 使用方式
 
@@ -140,6 +141,7 @@ This repo holds no code and is not deployed; it only carries router-backend as a
 | Subsystem | Repo | Deployment / output |
 |---|---|---|
 | `router-backend/` | [beethoreven/router-backend](https://github.com/beethoreven/router-backend) | Shared backend deployed on Render; mama-stocker is its `apps/mama_stocker/`, mounted at `/mama-stocker` |
+| `mama-stocker-playwright/` | [beethoreven/mama-stocker-playwright](https://github.com/beethoreven/mama-stocker-playwright) | Not deployed; end-to-end tests from the LINE side, run locally only. The spec is in [`spec/SPEC.md`](spec/SPEC.md) |
 
 ### Usage
 
